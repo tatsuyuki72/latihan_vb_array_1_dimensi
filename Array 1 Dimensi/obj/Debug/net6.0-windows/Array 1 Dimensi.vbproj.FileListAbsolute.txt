@@ -1,0 +1,16 @@
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\Array_1_Dimensi.Form1.resources
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\Array 1 Dimensi.vbproj.GenerateResource.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\Array 1 Dimensi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\Array 1 Dimensi.AssemblyInfoInputs.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\Array 1 Dimensi.AssemblyInfo.vb
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\Array 1 Dimensi.vbproj.CoreCompileInputs.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\bin\Debug\net6.0-windows\Array 1 Dimensi.exe
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\bin\Debug\net6.0-windows\Array 1 Dimensi.deps.json
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\bin\Debug\net6.0-windows\Array 1 Dimensi.runtimeconfig.json
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\bin\Debug\net6.0-windows\Array 1 Dimensi.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\bin\Debug\net6.0-windows\Array 1 Dimensi.pdb
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\Array 1 Dimensi.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\refint\Array 1 Dimensi.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\Array 1 Dimensi.pdb
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\Array 1 Dimensi.genruntimeconfig.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Program Orientasi Objek\Latihan VB\P6 Array 1 Dimensi\Array 1 Dimensi\Array 1 Dimensi\obj\Debug\net6.0-windows\ref\Array 1 Dimensi.dll
